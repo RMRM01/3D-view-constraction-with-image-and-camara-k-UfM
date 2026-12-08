@@ -1,0 +1,4 @@
+ISO: 250
+Shutter: 1/100
+Focus: 70
+WB: 4600
